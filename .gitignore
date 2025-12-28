@@ -1,0 +1,7 @@
+/.vs
+/res
+
+*Debug/
+*Release/
+*x64/
+*ARM64/
